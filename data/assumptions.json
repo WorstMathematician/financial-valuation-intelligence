@@ -1,0 +1,9 @@
+{
+  "anchor_year": 2026, "benchmark_price": 373.02, "shares_m": 7427,
+  "scenarios": {
+    "bear": {"growth": [0.10,0.09,0.08,0.07,0.06], "cfo_margin": 0.47, "capex_margin": 0.31, "discount": 0.12, "terminal_growth": 0.02},
+    "base": {"growth": [0.14,0.12,0.10,0.08,0.06], "cfo_margin": 0.52, "capex_margin": 0.23, "discount": 0.10, "terminal_growth": 0.03},
+    "bull": {"growth": [0.18,0.16,0.13,0.10,0.08], "cfo_margin": 0.55, "capex_margin": 0.19, "discount": 0.085, "terminal_growth": 0.035}
+  },
+  "sbc_margin_stress": 0.03738, "simulation_seed": 42, "simulation_draws": 10000
+}

@@ -1,0 +1,15 @@
+{
+ "year": 2026, "revenue_m":331839, "ebit_m":155237, "pretax_income_m":165934, "tax_expense_m":32185,
+ "depreciation_proxy_m":38534, "cash_capex_m":115948, "new_finance_lease_assets_m":24608,
+ "cash_and_short_term_investments_m":76843, "debt_book_m":40294, "debt_fair_m":36500, "finance_lease_liabilities_m":66594,
+ "receivables_m":80876,"inventory_m":1397,"accounts_payable_m":42416,"unearned_revenue_m":72965,
+ "prior_receivables_m":69905,"prior_inventory_m":938,"prior_accounts_payable_m":27724,"prior_unearned_revenue_m":64555,
+ "interest_expense_m":3051,"shares_m":7427,"price":373.02,
+ "source_id":"MSFT26; SEC-PRICE",
+ "risk_free_assumed":0.04,"erp_assumed":0.05,"cost_debt_assumed":0.045,
+ "scenario_targets":{
+  "bear":{"growth":[0.10,0.09,0.08,0.07,0.06],"ebit_margin":0.40,"da_margin":0.16,"total_capex_margin":0.34,"nwc_margin":-0.08,"terminal_growth":0.02,"wacc_shift":0.02},
+  "base":{"growth":[0.14,0.12,0.10,0.08,0.06],"ebit_margin":0.46,"da_margin":0.17,"total_capex_margin":0.28,"nwc_margin":-0.10,"terminal_growth":0.03,"wacc_shift":0},
+  "bull":{"growth":[0.18,0.16,0.14,0.10,0.08],"ebit_margin":0.50,"da_margin":0.17,"total_capex_margin":0.23,"nwc_margin":-0.12,"terminal_growth":0.035,"wacc_shift":-0.01}
+ }
+}
